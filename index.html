@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Odessa Kuaför Sarıyer | Kadın Kuaförü - Saç, Balyaj, Manikür | Sarıyer İstanbul</title>
-<meta name="description" content="Sarıyer Maden'de kadın kuaförü Odessa Kuaför. Saç kesimi, balyaj, boya, manikür, pedikür ve cilt bakımı. Google'da 4.5/5 puan. Hemen randevu alın: (0212) 342 35 85">
-<meta property="og:title" content="Odessa Kuaför Sarıyer | Kadın Kuaförü - Saç, Balyaj, Manikür">
-<meta property="og:description" content="Sarıyer Maden'de kadın kuaförü Odessa Kuaför. Saç kesimi, balyaj, boya, manikür, pedikür ve cilt bakımı. Google'da 4.5/5 puan. Hemen randevu alın: (0212) 342 35 85">
+<title>Odessa Kuaför Sarıyer | Profesyonel Kadın Kuaförü</title>
+<meta name="description" content="Odessa Kuaför Sarıyer — Sarıyer'in en güvenilen kadın kuaförü. Balyaj, saç boyama, manikür, kaş tasarımı ve daha fazlası. Hemen randevu alın: (0212) 342 35 85">
+<meta property="og:title" content="Odessa Kuaför Sarıyer | Profesyonel Kadın Kuaförü">
+<meta property="og:description" content="Sarıyer'in en güvenilen kadın kuaförü. Uzman balyaj, renklendirme, manikür ve bakım hizmetleri. Google 4.5/5 puan.">
 <meta property="og:image" content="https://lh3.googleusercontent.com/places/ANXAkqECIuChBSx3AOlo55LUL0El4qrMoXt8L0meDg_eG3wdA8dUvXMsYVm3vjlALA8jFCnIVsSKgErlVxKYz-F05GucffmpUfGblrY=s1600-w800">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -29,1084 +29,977 @@
   },
   "telephone": "+902123423585",
   "url": "https://www.instagram.com/odessa_kuafor_sariyer/",
+  "openingHours": ["Mo-Sa 09:00-19:00"],
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.5",
     "reviewCount": "63"
   },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-      "opens": "09:00",
-      "closes": "19:00"
-    }
-  ],
   "priceRange": "₺₺",
-  "servesCuisine": "Kadın Kuaförü",
-  "sameAs": ["https://www.instagram.com/odessa_kuafor_sariyer/"]
+  "servesCuisine": [],
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 41.1891,
+    "longitude": 29.0511
+  }
 }
 </script>
 <style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: #1A1A1A;
+  color: #F2F2F2;
+  overflow-x: hidden;
+}
 
-  :root {
-    --primary: #C9A87C;
-    --primary-hover: #B8956A;
-    --secondary-bg: #F5F0EB;
-    --dark: #2C2C2C;
-    --body: #5A5A5A;
-    --white: #FFFFFF;
-    --divider: #E8E0D8;
-    --whatsapp: #25D366;
-  }
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #111; }
+::-webkit-scrollbar-thumb { background: #D4A853; }
 
-  html { scroll-behavior: smooth; }
+/* ===== NAV ===== */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  background: rgba(17,17,17,0.97);
+  border-bottom: 1px solid rgba(212,168,83,0.2);
+  padding: 0 32px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-logo {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: #FFFFFF;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+.nav-logo span { color: #D4A853; }
+.nav-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+.nav-links a {
+  color: #8A8A8A;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+.nav-links a:hover { color: #D4A853; }
+.nav-tel {
+  font-size: 13px;
+  font-weight: 700;
+  color: #D4A853;
+  text-decoration: none;
+  letter-spacing: 1px;
+  border: 1px solid #D4A853;
+  padding: 8px 18px;
+  transition: background 0.3s, color 0.3s;
+}
+.nav-tel:hover { background: #D4A853; color: #111; }
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+}
+.hamburger span {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background: #D4A853;
+  transition: all 0.3s;
+}
+.hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 64px; left: 0; right: 0;
+  background: #0D0D0D;
+  border-bottom: 2px solid #D4A853;
+  z-index: 999;
+  padding: 24px 32px;
+  flex-direction: column;
+  gap: 20px;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  color: #F2F2F2;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(212,168,83,0.1);
+  transition: color 0.3s;
+}
+.mobile-menu a:hover { color: #D4A853; }
 
-  body {
-    font-family: 'Nunito Sans', sans-serif;
-    color: var(--body);
-    background: var(--white);
-    overflow-x: hidden;
-  }
+/* ===== HERO ===== */
+#hero {
+  min-height: 100vh;
+  background: #111111;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 24px 80px;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://lh3.googleusercontent.com/places/ANXAkqECIuChBSx3AOlo55LUL0El4qrMoXt8L0meDg_eG3wdA8dUvXMsYVm3vjlALA8jFCnIVsSKgErlVxKYz-F05GucffmpUfGblrY=s1600-w800');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(17,17,17,0.72) 0%, rgba(17,17,17,0.97) 100%);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+  width: 100%;
+}
+.hero-gold-line {
+  width: 40px;
+  height: 2px;
+  background: #D4A853;
+  margin: 0 auto 20px;
+}
+.hero-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  color: #D4A853;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.hero-main-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: 64px;
+  color: #FFFFFF;
+  letter-spacing: 2px;
+  line-height: 1.05;
+  margin-bottom: 10px;
+}
+.hero-sub-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 28px;
+  color: #D4A853;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+.hero-desc {
+  font-size: 18px;
+  font-weight: 400;
+  color: #F2F2F2;
+  max-width: 600px;
+  margin: 0 auto 28px;
+  line-height: 1.7;
+}
+.hero-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 36px;
+  background: rgba(212,168,83,0.08);
+  border: 1px solid rgba(212,168,83,0.2);
+  padding: 10px 24px;
+}
+.hero-rating-stars {
+  font-size: 16px;
+  color: #D4A853;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+}
+.hero-rating-count {
+  font-size: 14px;
+  color: #8A8A8A;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+}
+.hero-ctas {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+}
+.btn-gold {
+  display: inline-block;
+  background: #D4A853;
+  color: #111111;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 16px 36px;
+  border-radius: 0;
+  text-decoration: none;
+  border: 2px solid #D4A853;
+  transition: background 0.3s, color 0.3s;
+  white-space: nowrap;
+}
+.btn-gold:hover { background: transparent; color: #D4A853; }
+.btn-outline-gold {
+  display: inline-block;
+  background: transparent;
+  color: #D4A853;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 16px 36px;
+  border-radius: 0;
+  text-decoration: none;
+  border: 2px solid #D4A853;
+  transition: background 0.3s, color 0.3s;
+  white-space: nowrap;
+}
+.btn-outline-gold:hover { background: #D4A853; color: #111; }
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.scroll-chevron {
+  width: 20px;
+  height: 20px;
+  border-right: 2px solid #D4A853;
+  border-bottom: 2px solid #D4A853;
+  transform: rotate(45deg);
+  animation: bounce 1.5s infinite;
+}
+@keyframes bounce {
+  0%, 100% { transform: rotate(45deg) translateY(0); }
+  50% { transform: rotate(45deg) translateY(6px); }
+}
 
-  h1, h2, h3 { font-family: 'Cormorant Garamond', serif; color: var(--dark); }
+/* ===== SECTION COMMONS ===== */
+.section-label {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: #D4A853;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.section-label-with-line {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.section-label-with-line::after {
+  content: '';
+  height: 1px;
+  width: 40px;
+  background: #D4A853;
+}
+.section-heading {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 40px;
+  color: #FFFFFF;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+.section-subtext {
+  font-size: 16px;
+  color: #8A8A8A;
+  font-weight: 400;
+  margin-bottom: 48px;
+}
+.text-center { text-align: center; }
+section { padding: 96px 24px; }
 
-  img { max-width: 100%; display: block; }
+/* ===== SERVICES ===== */
+#hizmetler {
+  background: #111111;
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  max-width: 1100px;
+  margin: 0 auto 48px;
+}
+.service-card {
+  background: #242424;
+  border-radius: 0;
+  border-left: 3px solid #D4A853;
+  padding: 24px 32px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  transition: background 0.3s;
+}
+.service-card:hover { background: #2c2c2c; }
+.service-number {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: 48px;
+  color: rgba(212,168,83,0.3);
+  line-height: 1;
+  flex-shrink: 0;
+  min-width: 56px;
+}
+.service-info {}
+.service-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+.service-desc {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #8A8A8A;
+  line-height: 1.6;
+}
+.services-divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(212,168,83,0.3);
+  margin: 0 auto 40px;
+  max-width: 1100px;
+}
+.services-cta { text-align: center; }
 
-  a { text-decoration: none; color: inherit; }
+/* ===== ABOUT ===== */
+#hakkimizda {
+  background: #1A1A1A;
+}
+.about-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 55% 45%;
+  gap: 64px;
+  align-items: center;
+}
+.about-image-wrap {
+  position: relative;
+  border-left: 3px solid #D4A853;
+}
+.about-image-wrap img {
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+  display: block;
+}
+.about-text {}
+.about-features {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.about-feature-item {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #D4A853;
+}
+.about-para {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #F2F2F2;
+  margin-bottom: 16px;
+}
 
-  .section-label {
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 12px;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-    color: var(--primary);
-    display: inline-block;
-    margin-bottom: 12px;
-  }
+/* ===== GALLERY ===== */
+#galeri {
+  background: #111111;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.gallery-item {
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+.gallery-item:hover img { transform: scale(1.06); }
 
-  .section-label::after {
-    content: '';
-    display: block;
-    width: 40px;
-    height: 2px;
-    background: var(--primary);
-    margin-top: 6px;
-  }
+/* ===== TESTIMONIALS ===== */
+#yorumlar {
+  background: #1A1A1A;
+}
+.rating-display {
+  text-align: center;
+  margin-bottom: 56px;
+}
+.rating-score {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: 72px;
+  color: #D4A853;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.rating-label {
+  font-size: 14px;
+  color: #8A8A8A;
+  margin-bottom: 4px;
+}
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto 48px;
+}
+.review-card {
+  background: #242424;
+  border-radius: 0;
+  border-top: 3px solid #D4A853;
+  padding: 40px;
+}
+.review-stars {
+  color: #D4A853;
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+.review-quote {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 16px;
+  color: #F2F2F2;
+  line-height: 1.75;
+  margin-bottom: 24px;
+}
+.review-author {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #D4A853;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.review-name {
+  font-size: 13px;
+  color: #8A8A8A;
+  margin-top: 4px;
+}
+.google-badge-wrap { text-align: center; }
+.google-badge {
+  display: inline-block;
+  border: 1px solid rgba(138,138,138,0.3);
+  padding: 12px 28px;
+  border-radius: 100px;
+  color: #8A8A8A;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: border-color 0.3s, color 0.3s;
+}
+.google-badge:hover { border-color: #D4A853; color: #D4A853; }
 
-  .btn-primary {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--primary);
-    color: var(--white);
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 15px;
-    padding: 14px 28px;
-    border-radius: 50px;
-    border: 2px solid var(--primary);
-    cursor: pointer;
-    transition: background 0.25s, transform 0.2s;
-    text-align: center;
-    justify-content: center;
-  }
+/* ===== CONTACT ===== */
+#iletisim {
+  background: #111111;
+}
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: start;
+}
+.contact-card {
+  background: #242424;
+  padding: 48px;
+  border-radius: 0;
+}
+.contact-card-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #FFFFFF;
+  margin-bottom: 32px;
+}
+.contact-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+.contact-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.contact-text {
+  font-size: 15px;
+  color: #F2F2F2;
+  line-height: 1.5;
+}
+.contact-text a {
+  color: #F2F2F2;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.contact-text a:hover { color: #D4A853; }
+.contact-tel-link {
+  font-size: 18px;
+  font-weight: 600;
+  color: #D4A853;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+.contact-tel-link:hover { opacity: 0.8; }
+.contact-hours {
+  background: rgba(212,168,83,0.05);
+  border: 1px solid rgba(212,168,83,0.15);
+  padding: 16px 20px;
+  margin-bottom: 32px;
+}
+.contact-hours-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #D4A853;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.contact-hours-text {
+  font-size: 14px;
+  color: #F2F2F2;
+}
+.contact-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.btn-full {
+  display: block;
+  width: 100%;
+  padding: 18px;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 0;
+  transition: opacity 0.3s;
+}
+.btn-full:hover { opacity: 0.88; }
+.btn-gold-full { background: #D4A853; color: #111111; border: 2px solid #D4A853; }
+.btn-wa-full { background: #25D366; color: #FFFFFF; border: 2px solid #25D366; }
+.map-wrap {
+  border: 3px solid #D4A853;
+  overflow: hidden;
+}
+.map-wrap iframe {
+  width: 100%;
+  height: 520px;
+  display: block;
+  border: 0;
+  filter: grayscale(30%) contrast(1.05);
+}
 
-  .btn-primary:hover {
-    background: var(--primary-hover);
-    border-color: var(--primary-hover);
-    transform: translateY(-2px);
-  }
+/* ===== FOOTER ===== */
+footer {
+  background: #0D0D0D;
+  padding: 0;
+}
+.footer-top-line {
+  width: 100%;
+  height: 1px;
+  background: rgba(212,168,83,0.5);
+}
+.footer-main {
+  padding: 56px 32px 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 48px;
+}
+.footer-brand-name {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #FFFFFF;
+  margin-bottom: 12px;
+}
+.footer-address {
+  font-size: 13px;
+  color: #8A8A8A;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+.footer-hours-info {
+  font-size: 12px;
+  color: #8A8A8A;
+}
+.footer-col-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #D4A853;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-links a {
+  color: #8A8A8A;
+  text-decoration: none;
+  font-size: 13px;
+  transition: color 0.3s;
+}
+.footer-links a:hover { color: #D4A853; }
+.footer-tel-display {
+  font-size: 16px;
+  font-weight: 600;
+  color: #D4A853;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 20px;
+  transition: opacity 0.3s;
+}
+.footer-tel-display:hover { opacity: 0.8; }
+.footer-social {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+.footer-social a {
+  color: #8A8A8A;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+.footer-social a:hover { color: #D4A853; }
+.footer-bottom-line {
+  width: 100%;
+  height: 1px;
+  background: rgba(255,255,255,0.05);
+  margin: 0 32px;
+  width: calc(100% - 64px);
+}
+.footer-bottom {
+  padding: 20px 32px;
+  text-align: center;
+  font-size: 12px;
+  color: #8A8A8A;
+  line-height: 1.7;
+}
+.footer-bottom a {
+  color: #D4A853;
+  text-decoration: none;
+  font-weight: 700;
+  transition: opacity 0.3s;
+}
+.footer-bottom a:hover { opacity: 0.8; }
 
-  .btn-outline {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: transparent;
-    color: var(--primary);
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 15px;
-    padding: 14px 28px;
-    border-radius: 50px;
-    border: 2px solid var(--primary);
-    cursor: pointer;
-    transition: background 0.25s, color 0.25s, transform 0.2s;
-    text-align: center;
-    justify-content: center;
-  }
+/* ===== WHATSAPP FLOAT ===== */
+.whatsapp-float {
+  position: fixed;
+  bottom: 80px;
+  right: 24px;
+  z-index: 998;
+  background: #25D366;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,0.5); }
+.whatsapp-float svg { width: 30px; height: 30px; fill: #fff; }
 
-  .btn-outline:hover {
-    background: var(--primary);
-    color: var(--white);
-    transform: translateY(-2px);
-  }
+/* ===== MOBILE STICKY BAR ===== */
+.mobile-sticky-bar {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 997;
+  background: #D4A853;
+  height: 56px;
+  align-items: center;
+  justify-content: center;
+}
+.mobile-sticky-bar a {
+  color: #111111;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
 
-  .btn-whatsapp {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: var(--whatsapp);
-    color: var(--white);
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 15px;
-    padding: 14px 28px;
-    border-radius: 50px;
-    border: none;
-    cursor: pointer;
-    transition: background 0.25s, transform 0.2s;
-    text-align: center;
-    justify-content: center;
-  }
+/* ===== KVKK BANNER ===== */
+.kvkk-banner {
+  position: fixed;
+  bottom: 56px;
+  left: 0; right: 0;
+  z-index: 996;
+  background: #1A1A1A;
+  border-top: 2px solid #D4A853;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.kvkk-text {
+  font-size: 13px;
+  color: #8A8A8A;
+  flex: 1;
+  min-width: 200px;
+  line-height: 1.5;
+}
+.kvkk-text a { color: #D4A853; text-decoration: none; }
+.kvkk-btn {
+  background: #D4A853;
+  color: #111;
+  border: none;
+  padding: 10px 24px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 0;
+  white-space: nowrap;
+  transition: opacity 0.3s;
+}
+.kvkk-btn:hover { opacity: 0.85; }
 
-  .btn-whatsapp:hover {
-    background: #1ebe5b;
-    transform: translateY(-2px);
-  }
-
-  .container {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-  }
-
-  /* NAV */
-  #navbar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    z-index: 1000;
-    background: rgba(255,255,255,0.97);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--divider);
-    transition: box-shadow 0.3s;
-  }
-
-  #navbar.scrolled {
-    box-shadow: 0 2px 20px rgba(0,0,0,0.08);
-  }
-
-  .nav-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 16px 20px;
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-
-  .nav-logo {
-    font-family: 'Cormorant Garamond', serif;
-    font-weight: 600;
-    font-size: 22px;
-    color: var(--dark);
-    letter-spacing: 0.5px;
-  }
-
-  .nav-links {
-    display: none;
-    align-items: center;
-    gap: 32px;
-    list-style: none;
-  }
-
-  .nav-links a {
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 14px;
-    color: var(--body);
-    transition: color 0.2s;
-  }
-
-  .nav-links a:hover { color: var(--primary); }
-
-  .nav-right {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-
-  .nav-call-btn {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    background: var(--primary);
-    color: var(--white);
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 13px;
-    padding: 9px 18px;
-    border-radius: 50px;
-    transition: background 0.25s;
-    white-space: nowrap;
-  }
-
-  .nav-call-btn:hover { background: var(--primary-hover); }
-
-  .hamburger {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    cursor: pointer;
-    padding: 4px;
-    background: none;
-    border: none;
-  }
-
-  .hamburger span {
-    display: block;
-    width: 24px;
-    height: 2px;
-    background: var(--dark);
-    border-radius: 2px;
-    transition: all 0.3s;
-  }
-
-  .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
-  .hamburger.active span:nth-child(2) { opacity: 0; }
-  .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
-
-  .mobile-menu {
-    display: none;
-    flex-direction: column;
-    background: var(--white);
-    border-top: 1px solid var(--divider);
-    padding: 16px 20px;
-    gap: 4px;
-  }
-
-  .mobile-menu.open { display: flex; }
-
-  .mobile-menu a {
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 15px;
-    color: var(--body);
-    padding: 12px 0;
-    border-bottom: 1px solid var(--divider);
-    transition: color 0.2s;
-  }
-
-  .mobile-menu a:last-child { border-bottom: none; }
-  .mobile-menu a:hover { color: var(--primary); }
-
-  /* HERO */
-  #hero {
-    min-height: 100vh;
-    position: relative;
-    display: flex;
-    align-items: center;
-    overflow: hidden;
-    padding-top: 70px;
-  }
-
-  .hero-bg {
-    position: absolute;
-    inset: 0;
-    background-image: url('https://lh3.googleusercontent.com/places/ANXAkqECIuChBSx3AOlo55LUL0El4qrMoXt8L0meDg_eG3wdA8dUvXMsYVm3vjlALA8jFCnIVsSKgErlVxKYz-F05GucffmpUfGblrY=s1600-w800');
-    background-size: cover;
-    background-position: center;
-    filter: blur(2px);
-    transform: scale(1.04);
-  }
-
-  .hero-overlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(255,255,255,0.72);
-  }
-
-  .hero-content {
-    position: relative;
-    z-index: 2;
-    padding: 60px 20px;
-    max-width: 1200px;
-    margin: 0 auto;
-    width: 100%;
-  }
-
-  .hero-text-area {
-    max-width: 620px;
-  }
-
-  .hero-top-label {
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 11px;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-    color: var(--primary);
-    margin-bottom: 8px;
-  }
-
-  .hero-gold-line {
-    width: 50px;
-    height: 2px;
-    background: var(--primary);
-    margin-bottom: 20px;
-  }
-
-  .hero-title {
-    font-size: 36px;
-    font-weight: 700;
-    line-height: 1.15;
-    color: var(--dark);
-    margin-bottom: 16px;
-  }
-
-  .hero-subtitle {
-    font-size: 16px;
-    line-height: 1.7;
-    color: var(--body);
-    margin-bottom: 24px;
-    max-width: 500px;
-  }
-
-  .hero-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    background: var(--primary);
-    color: var(--white);
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 13px;
-    padding: 8px 20px;
-    border-radius: 50px;
-    margin-bottom: 28px;
-  }
-
-  .hero-btns {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  .hero-btns a { width: 100%; }
-
-  /* SERVICES */
-  #hizmetler {
-    background: var(--secondary-bg);
-    padding: 80px 0;
-  }
-
-  .section-header {
-    text-align: center;
-    margin-bottom: 48px;
-  }
-
-  .section-header .section-label { display: block; text-align: center; }
-  .section-header .section-label::after { margin: 6px auto 0; }
-
-  .section-title {
-    font-size: 32px;
-    font-weight: 600;
-    margin-bottom: 12px;
-    line-height: 1.25;
-  }
-
-  .section-sub {
-    font-size: 15px;
-    color: var(--body);
-    max-width: 540px;
-    margin: 0 auto;
-    line-height: 1.7;
-  }
-
-  .services-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-    margin-bottom: 40px;
-  }
-
-  .service-card {
-    background: var(--white);
-    border-radius: 16px;
-    padding: 32px 24px;
-    text-align: center;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
-    transition: transform 0.25s, box-shadow 0.25s;
-  }
-
-  .service-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 32px rgba(201,168,124,0.15);
-  }
-
-  .service-icon {
-    font-size: 36px;
-    margin-bottom: 16px;
-    display: block;
-  }
-
-  .service-title {
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 17px;
-    color: var(--dark);
-    margin-bottom: 10px;
-  }
-
-  .service-desc {
-    font-size: 14px;
-    line-height: 1.65;
-    color: var(--body);
-  }
-
-  .services-cta { text-align: center; }
-
-  /* ABOUT */
-  #hakkimizda {
-    background: var(--white);
-    padding: 80px 0;
-  }
-
-  .about-grid {
-    display: grid;
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .nav-links, .nav-tel { display: none; }
+  .hamburger { display: flex; }
+  .hero-main-title { font-size: 40px; }
+  .hero-sub-title { font-size: 20px; }
+  .hero-desc { font-size: 15px; }
+  .services-grid { grid-template-columns: 1fr; }
+  .about-container {
     grid-template-columns: 1fr;
     gap: 40px;
-    align-items: center;
   }
-
-  .about-image {
-    border-radius: 20px;
-    overflow: hidden;
-    box-shadow: 0 8px 40px rgba(0,0,0,0.1);
-    aspect-ratio: 4/3;
-  }
-
-  .about-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.4s;
-  }
-
-  .about-image:hover img { transform: scale(1.03); }
-
-  .about-text .section-label { display: inline-block; }
-
-  .about-heading {
-    font-size: 32px;
-    font-weight: 600;
-    line-height: 1.25;
-    margin-bottom: 20px;
-  }
-
-  .about-para {
-    font-size: 15px;
-    line-height: 1.8;
-    color: var(--body);
-    margin-bottom: 32px;
-  }
-
-  .stats-row {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-  }
-
-  .stat-box {
-    flex: 1;
-    min-width: 80px;
-    background: var(--secondary-bg);
-    border-radius: 12px;
-    padding: 20px 16px;
-    text-align: center;
-    border: 1px solid var(--divider);
-  }
-
-  .stat-number {
-    font-family: 'Cormorant Garamond', serif;
-    font-weight: 700;
-    font-size: 34px;
-    color: var(--primary);
-    display: block;
-    line-height: 1;
-    margin-bottom: 6px;
-  }
-
-  .stat-label {
-    font-size: 12px;
-    color: var(--body);
-    font-weight: 400;
-    line-height: 1.4;
-  }
-
-  /* GALLERY */
-  #galeri {
-    background: var(--secondary-bg);
-    padding: 80px 0;
-  }
-
-  .gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-  }
-
-  .gallery-item {
-    border-radius: 12px;
-    overflow: hidden;
-    aspect-ratio: 1/1;
-    cursor: pointer;
-  }
-
-  .gallery-item img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.4s;
-  }
-
-  .gallery-item:hover img { transform: scale(1.06); }
-
-  /* TESTIMONIALS */
-  #yorumlar {
-    background: var(--white);
-    padding: 80px 0;
-  }
-
-  .testimonials-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-    margin-bottom: 36px;
-  }
-
-  .testimonial-card {
-    background: var(--secondary-bg);
-    border-radius: 16px;
-    padding: 28px 24px;
-    border: 1px solid var(--divider);
-    transition: transform 0.25s, box-shadow 0.25s;
-  }
-
-  .testimonial-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 28px rgba(0,0,0,0.07);
-  }
-
-  .stars {
-    font-size: 16px;
-    letter-spacing: 2px;
-    margin-bottom: 14px;
-    display: block;
-  }
-
-  .testimonial-quote {
-    font-family: 'Cormorant Garamond', serif;
-    font-style: italic;
-    font-size: 16px;
-    line-height: 1.7;
-    color: var(--dark);
-    margin-bottom: 16px;
-  }
-
-  .testimonial-author {
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 13px;
-    color: var(--body);
-  }
-
-  .rating-badge-wrap { text-align: center; }
-
-  .rating-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: var(--white);
-    border: 2px solid var(--divider);
-    border-radius: 50px;
-    padding: 12px 24px;
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 14px;
-    color: var(--dark);
-    transition: border-color 0.25s, transform 0.2s;
-  }
-
-  .rating-badge:hover {
-    border-color: var(--primary);
-    transform: translateY(-2px);
-  }
-
-  .google-g {
-    width: 22px;
-    height: 22px;
-    background: #4285F4;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    font-size: 12px;
-    font-weight: 700;
-    flex-shrink: 0;
-  }
-
-  /* CONTACT */
-  #iletisim {
-    background: var(--secondary-bg);
-    padding: 80px 0;
-  }
-
-  .contact-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
-
-  .contact-info-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 14px;
-    margin-bottom: 22px;
-  }
-
-  .contact-icon {
-    font-size: 20px;
-    flex-shrink: 0;
-    margin-top: 2px;
-  }
-
-  .contact-info-label {
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 13px;
-    color: var(--primary);
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-bottom: 4px;
-  }
-
-  .contact-info-value {
-    font-size: 15px;
-    color: var(--dark);
-    line-height: 1.5;
-  }
-
-  .contact-info-value a {
-    color: var(--dark);
-    transition: color 0.2s;
-  }
-
-  .contact-info-value a:hover { color: var(--primary); }
-
-  .contact-hours-grid {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 6px 16px;
-    margin-top: 6px;
-  }
-
-  .contact-hours-day {
-    font-weight: 600;
-    font-size: 14px;
-    color: var(--dark);
-  }
-
-  .contact-hours-time {
-    font-size: 14px;
-    color: var(--body);
-  }
-
-  .contact-cta-btns {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-top: 28px;
-  }
-
-  .map-wrapper {
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 4px 24px rgba(0,0,0,0.1);
-    height: 280px;
-  }
-
-  .map-wrapper iframe {
-    width: 100%;
-    height: 100%;
-    border: none;
-    display: block;
-  }
-
-  /* FOOTER */
-  footer {
-    background: var(--dark);
-    padding: 48px 0 28px;
-  }
-
-  .footer-inner {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 32px;
-    margin-bottom: 32px;
-  }
-
-  .footer-brand-name {
-    font-family: 'Cormorant Garamond', serif;
-    font-weight: 600;
-    font-size: 24px;
-    color: var(--white);
-    margin-bottom: 10px;
-  }
-
-  .footer-info {
-    font-size: 13px;
-    color: #999;
-    line-height: 1.7;
-  }
-
-  .footer-info a {
-    color: #bbb;
-    transition: color 0.2s;
-  }
-
-  .footer-info a:hover { color: var(--primary); }
-
-  .footer-social-title {
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 13px;
-    color: #999;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    margin-bottom: 14px;
-  }
-
-  .social-icons {
-    display: flex;
-    gap: 12px;
-  }
-
-  .social-icon {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    border: 1px solid #444;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--primary);
-    font-size: 16px;
-    transition: background 0.25s, border-color 0.25s;
-  }
-
-  .social-icon:hover {
-    background: var(--primary);
-    border-color: var(--primary);
-    color: white;
-  }
-
-  .footer-bottom {
-    border-top: 1px solid #3a3a3a;
-    padding-top: 24px;
-    text-align: center;
-    font-size: 12px;
-    color: #777;
-    line-height: 1.7;
-  }
-
-  .footer-bottom a {
-    color: var(--primary);
-    font-weight: 600;
-    transition: color 0.2s;
-  }
-
-  .footer-bottom a:hover { color: var(--primary-hover); }
-
-  /* FLOATING WA */
-  .wa-float {
-    position: fixed;
-    bottom: 80px;
-    right: 16px;
-    z-index: 9999;
-    width: 56px;
-    height: 56px;
-    border-radius: 50%;
-    background: var(--whatsapp);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-    transition: transform 0.25s;
-  }
-
-  .wa-float:hover {
-    transform: scale(1.1);
-  }
-
-  .wa-float svg { width: 28px; height: 28px; fill: white; }
-
-  .wa-tooltip {
-    display: none;
-    position: absolute;
-    right: 66px;
-    top: 50%;
-    transform: translateY(-50%);
-    background: var(--dark);
-    color: white;
-    font-family: 'Nunito Sans', sans-serif;
-    font-size: 12px;
-    font-weight: 600;
-    padding: 6px 12px;
-    border-radius: 8px;
-    white-space: nowrap;
-  }
-
-  .wa-float:hover .wa-tooltip { display: block; }
-
-  /* MOBILE STICKY BAR */
-  .mobile-cta-bar {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    z-index: 998;
-    background: var(--white);
-    border-top: 1px solid var(--divider);
-    padding: 10px 16px;
-    display: flex;
-    gap: 10px;
-    box-shadow: 0 -2px 16px rgba(0,0,0,0.08);
-  }
-
-  .mobile-cta-bar a {
-    flex: 1;
-    text-align: center;
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 700;
-    font-size: 14px;
-    padding: 12px 8px;
-    border-radius: 50px;
-  }
-
-  .mobile-cta-call {
-    background: var(--primary);
-    color: var(--white);
-    transition: background 0.25s;
-  }
-
-  .mobile-cta-call:hover { background: var(--primary-hover); }
-
-  .mobile-cta-wa {
-    background: var(--whatsapp);
-    color: var(--white);
-    transition: background 0.25s;
-  }
-
-  .mobile-cta-wa:hover { background: #1ebe5b; }
-
-  /* KVKK */
-  #kvkk-banner {
-    position: fixed;
-    bottom: 60px;
-    left: 0;
-    right: 0;
-    z-index: 9990;
-    background: rgba(44,44,44,0.97);
-    color: #ddd;
-    padding: 16px 20px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    flex-wrap: wrap;
-    font-size: 13px;
-    line-height: 1.5;
-    box-shadow: 0 -4px 20px rgba(0,0,0,0.2);
-  }
-
-  #kvkk-banner p { flex: 1; min-width: 200px; }
-
-  #kvkk-banner a { color: var(--primary); text-decoration: underline; }
-
-  #kvkk-accept {
-    background: var(--primary);
-    color: white;
-    border: none;
-    padding: 10px 22px;
-    border-radius: 50px;
-    font-family: 'Nunito Sans', sans-serif;
-    font-weight: 600;
-    font-size: 13px;
-    cursor: pointer;
-    white-space: nowrap;
-    transition: background 0.25s;
-    flex-shrink: 0;
-  }
-
-  #kvkk-accept:hover { background: var(--primary-hover); }
-
-  /* DESKTOP */
-  @media (min-width: 768px) {
-    .services-grid { grid-template-columns: repeat(2, 1fr); }
-    .gallery-grid { grid-template-columns: repeat(3, 1fr); }
-    .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
-    .footer-inner { grid-template-columns: 1fr 1fr; }
-    #kvkk-banner { bottom: 0; }
-    .mobile-cta-bar { display: none; }
-    .wa-float { bottom: 24px; right: 24px; width: 60px; height: 60px; }
-  }
-
-  @media (min-width: 1024px) {
-    .hero-title { font-size: 56px; }
-    .hero-subtitle { font-size: 20px; }
-    .section-title { font-size: 40px; }
-    .about-heading { font-size: 40px; }
-    .hero-btns { flex-direction: row; }
-    .hero-btns a { width: auto; }
-    .services-grid { grid-template-columns: repeat(3, 1fr); }
-    .about-grid { grid-template-columns: 1fr 1fr; gap: 64px; }
-    .gallery-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; }
-    .testimonials-grid { grid-template-columns: repeat(4, 1fr); }
-    .contact-grid { grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
-    .map-wrapper { height: 380px; }
-    .contact-cta-btns { flex-direction: column; }
-    .footer-inner { grid-template-columns: 1.5fr 1fr; gap: 48px; }
-    #kvkk-banner { bottom: 0; }
-  }
+  .about-image-wrap { order: 2; }
+  .about-text { order: 1; }
+  .about-image-wrap img { height: 320px; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .contact-container { grid-template-columns: 1fr; }
+  .map-wrap iframe { height: 280px; }
+  .footer-main { grid-template-columns: 1fr; gap: 32px; }
+  .mobile-sticky-bar { display: flex; }
+  .whatsapp-float { bottom: 80px; }
+  .kvkk-banner { bottom: 56px; }
+  section { padding: 64px 20px; }
+  .section-heading { font-size: 30px; }
+  .rating-score { font-size: 56px; }
+  .review-card { padding: 28px 24px; }
+  .contact-card { padding: 32px 24px; }
+}
+@media (max-width: 480px) {
+  nav { padding: 0 20px; }
+  .hero-ctas { flex-direction: column; align-items: center; }
+  .btn-gold, .btn-outline-gold { width: 100%; text-align: center; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+}
 </style>
 </head>
 <body>
 
 <!-- NAV -->
-<header id="navbar">
-  <div class="nav-inner">
-    <a href="#hero" class="nav-logo">Odessa Kuaför</a>
-    <nav>
-      <ul class="nav-links" id="desktopNav">
-        <li><a href="#hakkimizda">Hakkımızda</a></li>
-        <li><a href="#hizmetler">Hizmetler</a></li>
-        <li><a href="#galeri">Galeri</a></li>
-        <li><a href="#yorumlar">Yorumlar</a></li>
-        <li><a href="#iletisim">İletişim</a></li>
-      </ul>
-    </nav>
-    <div class="nav-right">
-      <a href="tel:02123423585" class="nav-call-btn">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11 19.79 19.79 0 01.07 2.24 2 2 0 012 .07h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
-        Ara
-      </a>
-      <button class="hamburger" id="hamburger" aria-label="Menü">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+<nav id="mainNav">
+  <a href="#hero" class="nav-logo">ODESSA <span>KUAFÖR</span></a>
+  <ul class="nav-links">
+    <li><a href="#hakkimizda">Hakkımızda</a></li>
+    <li><a href="#hizmetler">Hizmetler</a></li>
+    <li><a href="#galeri">Galeri</a></li>
+    <li><a href="#yorumlar">Yorumlar</a></li>
+    <li><a href="#iletisim">İletişim</a></li>
+  </ul>
+  <a href="tel:02123423585" class="nav-tel">☎ (0212) 342 35 85</a>
+  <div class="hamburger" id="hamburger" aria-label="Menü" role="button" tabindex="0">
+    <span></span><span></span><span></span>
   </div>
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="#hakkimizda" onclick="closeMobile()">Hakkımızda</a>
-    <a href="#hizmetler" onclick="closeMobile()">Hizmetler</a>
-    <a href="#galeri" onclick="closeMobile()">Galeri</a>
-    <a href="#yorumlar" onclick="closeMobile()">Yorumlar</a>
-    <a href="#iletisim" onclick="closeMobile()">İletişim</a>
-  </div>
-</header>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#hakkimizda" onclick="closeMobileMenu()">Hakkımızda</a>
+  <a href="#hizmetler" onclick="closeMobileMenu()">Hizmetler</a>
+  <a href="#galeri" onclick="closeMobileMenu()">Galeri</a>
+  <a href="#yorumlar" onclick="closeMobileMenu()">Yorumlar</a>
+  <a href="#iletisim" onclick="closeMobileMenu()">İletişim</a>
+  <a href="tel:02123423585" style="color:#D4A853;">☎ (0212) 342 35 85</a>
+</div>
 
 <!-- HERO -->
 <section id="hero">
   <div class="hero-bg"></div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    <div class="hero-text-area">
-      <p class="hero-top-label">Sarıyer Maden'in Güzellik Durağı</p>
-      <div class="hero-gold-line"></div>
-      <h1 class="hero-title">Odessa Kuaför Sarıyer</h1>
-      <p class="hero-subtitle">Sarıyer Maden'de yıllardır güzelliğinize değer katan profesyonel kadın kuaförü. Saç tasarımı, bakım, manikür ve daha fazlası.</p>
-      <div class="hero-badge">⭐ 4.5/5 Puan · 63 Google Yorumu</div>
-      <div class="hero-btns">
-        <a href="tel:02123423585" class="btn-primary">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11 19.79 19.79 0 01.07 2.24 2 2 0 012 .07h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
-          Hemen Randevu Al
-        </a>
-        <a href="#iletisim" class="btn-outline">Bize Ulaşın</a>
+    <div class="hero-gold-line"></div>
+    <p class="hero-label">SARIYER · İSTANBUL</p>
+    <h1 class="hero-main-title">ODESSA KUAFÖR</h1>
+    <p class="hero-sub-title">SARIYER</p>
+    <p class="hero-desc">Profesyonel saç tasarımı, balyaj, renklendirme ve bakım hizmetleriyle Sarıyer'in en güvenilen kadın kuaförü.</p>
+    <div style="display:flex;justify-content:center;margin-bottom:36px;">
+      <div class="hero-rating">
+        <span class="hero-rating-stars">★★★★½ &nbsp;4.5/5</span>
+        <span class="hero-rating-count">63 Google Yorumu</span>
       </div>
     </div>
+    <div class="hero-ctas">
+      <a href="tel:02123423585" class="btn-gold">RANDEVU AL — (0212) 342 35 85</a>
+      <a href="https://wa.me/902123423585?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" class="btn-outline-gold">WHATSAPP İLE YAZIN</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-chevron"></div>
   </div>
 </section>
 
 <!-- HİZMETLER -->
 <section id="hizmetler">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-label">Hizmetlerimiz</span>
-      <h2 class="section-title">Güzelliğiniz İçin Profesyonel Dokunuş</h2>
-      <p class="section-sub">Sarıyer Maden'deki salonumuzda sunduğumuz hizmetlerden bazıları:</p>
-    </div>
-    <div class="services-grid">
-      <div class="service-card">
-        <span class="service-icon">✂️</span>
-        <h3 class="service-title">Saç Kesimi &amp; Fön</h3>
-        <p class="service-desc">Yüz şeklinize ve tarzınıza uygun profesyonel saç kesimi ve fön hizmeti.</p>
-      </div>
-      <div class="service-card">
-        <span class="service-icon">🎨</span>
-        <h3 class="service-title">Balyaj &amp; Saç Boyama</h3>
-        <p class="service-desc">Doğal balyaj, ombre, röfle ve tam boya ile hayalinizdeki saç rengine kavuşun.</p>
-      </div>
-      <div class="service-card">
-        <span class="service-icon">💅</span>
-        <h3 class="service-title">Manikür &amp; Pedikür</h3>
-        <p class="service-desc">Neşe Hanım'ın usta ellerinde kalıcı oje, jel tırnak ve bakım hizmetleri.</p>
-      </div>
-      <div class="service-card">
-        <span class="service-icon">🧖‍♀️</span>
-        <h3 class="service-title">Cilt Bakımı</h3>
-        <p class="service-desc">Profesyonel cilt bakım uygulamalarıyla yüzünüze tazelik ve parlaklık katın.</p>
-      </div>
-      <div class="service-card">
-        <span class="service-icon">👁️</span>
-        <h3 class="service-title">Kaş Alma &amp; Şekillendirme</h3>
-        <p class="service-desc">Yüzünüze en uygun kaş tasarımı ile bakışlarınızı güçlendirin.</p>
-      </div>
-      <div class="service-card">
-        <span class="service-icon">💇‍♀️</span>
-        <h3 class="service-title">Saç Bakım &amp; Onarım</h3>
-        <p class="service-desc">Keratin bakım, protein tedavisi ve nem maskeleriyle saçlarınıza hayat verin.</p>
+  <div style="text-align:center;margin-bottom:16px;">
+    <p class="section-label">HİZMETLER</p>
+    <h2 class="section-heading">Hizmetlerimiz</h2>
+    <p class="section-subtext">Her detayda mükemmellik</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-number">01</div>
+      <div class="service-info">
+        <div class="service-title">Saç Kesimi &amp; Şekillendirme</div>
+        <div class="service-desc">Yüz yapınıza ve kişiliğinize özel saç kesimi, fön ve şekillendirme hizmetleri.</div>
       </div>
     </div>
-    <div class="services-cta">
-      <a href="tel:02123423585" class="btn-primary">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11 19.79 19.79 0 01.07 2.24 2 2 0 012 .07h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
-        Randevu İçin Arayın: (0212) 342 35 85
-      </a>
+    <div class="service-card">
+      <div class="service-number">02</div>
+      <div class="service-info">
+        <div class="service-title">Balyaj &amp; Ombre</div>
+        <div class="service-desc">Hüseyin Bey'in imzası doğal balyaj, ombre ve sombre teknikleriyle hayalinizdeki saça kavuşun.</div>
+      </div>
     </div>
+    <div class="service-card">
+      <div class="service-number">03</div>
+      <div class="service-info">
+        <div class="service-title">Saç Boyama &amp; Röfle</div>
+        <div class="service-desc">Profesyonel boya uygulamaları, kök boyama, röfle ve renk düzeltme işlemleri.</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-number">04</div>
+      <div class="service-info">
+        <div class="service-title">Manikür &amp; Pedikür</div>
+        <div class="service-desc">Neşe Hanım'ın uzman dokunuşuyla kalıcı oje, jel tırnak, protez tırnak ve el-ayak bakımı.</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-number">05</div>
+      <div class="service-info">
+        <div class="service-title">Kaş Tasarımı &amp; Kirpik</div>
+        <div class="service-desc">Yüzünüzü çerçeveleyen mükemmel kaş şekillendirme ve kirpik uygulamaları.</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-number">06</div>
+      <div class="service-info">
+        <div class="service-title">Saç Bakımı &amp; Onarım</div>
+        <div class="service-desc">Keratin bakım, botoks, nem tedavisi ve protein uygulamalarıyla saçlarınıza hayat verin.</div>
+      </div>
+    </div>
+  </div>
+  <div class="services-divider"></div>
+  <div class="services-cta">
+    <a href="tel:02123423585" class="btn-gold">RANDEVU İÇİN ARAYIN</a>
   </div>
 </section>
 
 <!-- HAKKIMIZDA -->
 <section id="hakkimizda">
-  <div class="container">
-    <div class="about-grid">
-      <div class="about-image">
-        <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZPU18BQ9xEuZsfrneDbI3MaMmay2Qt5eDsIDSGCuX6PQGaYO9ptF648q7Qz3DKGBc2Y4aVCkdJSlmcmHdJ8Fh4E-Wh02CjdgwV_X2ZnK4Tx6XFFOgoCFrRZeoyu3vLnZRp-WTq5jvFABkZ--N8=s1600-w800" alt="Odessa Kuaför Sarıyer salon iç mekan fotoğrafı" loading="lazy">
+  <div class="about-container">
+    <div class="about-image-wrap">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZNipv0vXuRwbL8rSk0CDB7M3joxA4wzMDlQ-VPStODCNZffmw9SL996w4OyISzp5QTEIpvUH3TXUwksmXMiNxng4cgvsSCsPiaCp3UArjwDMhT4sm7hV_3yveYt0JsMSgsdSM1TpI4Bs2aXc_I=s1600-w800" alt="Odessa Kuaför Sarıyer salon içi">
+    </div>
+    <div class="about-text">
+      <div class="section-label-with-line section-label" style="margin-bottom:20px;">HAKKIMIZDA</div>
+      <h2 class="section-heading" style="font-size:36px;">Güzelliğe Adanmış Yılların Deneyimi</h2>
+      <p class="about-para">Odessa Kuaför Sarıyer, Kilyos Caddesi üzerinde Maden Mahallesi'nin kalbinde yıllardır hizmet veren bir kadın güzellik merkezidir. Uzman ekibimiz — Hakan Bey'in vizyoner saç tasarımları, Hüseyin Bey'in mükemmeliyetçi balyaj teknikleri ve Neşe Hanım'ın manikür ve kaş konusundaki ustalığı — her müşterimize kişiye özel bir deneyim sunar.</p>
+      <p class="about-para">Salonumuzda sadece saçınızı değil, kendinizi hissetme şeklinizi değiştiriyoruz. Temiz, modern ve samimi ortamımızda güzelliğinizi keşfedin.</p>
+      <div class="about-features">
+        <div class="about-feature-item">✦ Uzman Balyaj &amp; Renklendirme</div>
+        <div class="about-feature-item">✦ Profesyonel Manikür &amp; Kaş Tasarımı</div>
+        <div class="about-feature-item">✦ Kişiye Özel Saç Bakım Programları</div>
       </div>
-      <div class="about-text">
-        <span class="section-label">Hakkımızda</span>
-        <h2 class="about-heading">Yıllardır Sarıyer'de Güzelliğinize Dokunuyoruz</h2>
-        <p class="about-para">Odessa Kuaför Sarıyer, Maden Mahallesi'nde Kilyos Caddesi üzerinde yıllardır hizmet veren güvenilir bir kadın kuaförüdür. Deneyimli ekibimizle saç kesimi, balyaj, boya, fön, manikür, pedikür ve cilt bakımı gibi geniş bir hizmet yelpazesinde sizlere özel çözümler sunuyoruz. Müşterilerimizin memnuniyeti ve doğal güzelliklerini ön plana çıkarmak en büyük önceliğimizdir. Hakan Bey'in uzmanlığı, Neşe Hanım'ın manikür ve kaş alma konusundaki ustalığı ve Hüseyin Bey'in balyaj sanatıyla her ziyaretinizde kendinizi özel hissedeceksiniz.</p>
-        <div class="stats-row">
-          <div class="stat-box">
-            <span class="stat-number">15+</span>
-            <span class="stat-label">Yıllık Deneyim</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-number">63</span>
-            <span class="stat-label">Google Yorumu</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-number">4.5/5</span>
-            <span class="stat-label">Müşteri Puanı</span>
-          </div>
-        </div>
+      <div style="margin-top:36px;display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="tel:02123423585" class="btn-gold">HEMEN ARAYIN</a>
+        <a href="https://wa.me/902123423585?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" class="btn-outline-gold">WHATSAPP</a>
       </div>
     </div>
   </div>
@@ -1114,247 +1007,253 @@
 
 <!-- GALERİ -->
 <section id="galeri">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-label">Galeri</span>
-      <h2 class="section-title">Çalışmalarımızdan</h2>
-      <p class="section-sub">Salonumuzdan ve çalışmalarımızdan kareler.</p>
+  <div style="text-align:center;margin-bottom:48px;">
+    <p class="section-label">GALERİ</p>
+    <h2 class="section-heading">Çalışmalarımızdan</h2>
+    <p class="section-subtext">Ekibimizin imzasını taşıyan dönüşümler</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="https://lh3.googleusercontent.com/places/ANXAkqECIuChBSx3AOlo55LUL0El4qrMoXt8L0meDg_eG3wdA8dUvXMsYVm3vjlALA8jFCnIVsSKgErlVxKYz-F05GucffmpUfGblrY=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 1">
     </div>
-    <div class="gallery-grid">
-      <div class="gallery-item">
-        <img src="https://lh3.googleusercontent.com/places/ANXAkqECIuChBSx3AOlo55LUL0El4qrMoXt8L0meDg_eG3wdA8dUvXMsYVm3vjlALA8jFCnIVsSKgErlVxKYz-F05GucffmpUfGblrY=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 1" loading="lazy">
-      </div>
-      <div class="gallery-item">
-        <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZPU18BQ9xEuZsfrneDbI3MaMmay2Qt5eDsIDSGCuX6PQGaYO9ptF648q7Qz3DKGBc2Y4aVCkdJSlmcmHdJ8Fh4E-Wh02CjdgwV_X2ZnK4Tx6XFFOgoCFrRZeoyu3vLnZRp-WTq5jvFABkZ--N8=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 2" loading="lazy">
-      </div>
-      <div class="gallery-item">
-        <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZMk4aU0Xx1Mvoe1EVPRy85ZMpDXUo3LWSmLn-Di0QVYbFQZYbE4FLOKoXQaA5VHJuFEujJoeq4WUTmJKoy7eMGHyvabY_8YoLiMjjSacm5B1bwpisPuFz0KnBKmWKCUPb9FiJPfwXYxuV1ABuY=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 3" loading="lazy">
-      </div>
-      <div class="gallery-item">
-        <img src="https://lh3.googleusercontent.com/places/ANXAkqGr00qVltKEPZHJueFOHwlymzx86ccSSMGus8qKnUTJ1c7IYHZZJ2PwN8HQe-x06_l_YI--v3vLZ7DTnPBhY8ZIfF18wa7Z7hM=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 4" loading="lazy">
-      </div>
-      <div class="gallery-item">
-        <img src="https://lh3.googleusercontent.com/places/ANXAkqGYKFRtt2bdoG5fdEmvWCh9dMvVN0LZJJz-SQVA_RkhYXYNafFSEQ88rhF-xC5zE8pkKNhxHMwwVajDin0WxOwrPYH8YnazI1U=s1600-w600" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 5" loading="lazy">
-      </div>
-      <div class="gallery-item">
-        <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZPX_avKqecNkLo8RRcQWqhFgVCZM5RVftXVC372ehbF4xtg-HHtO2SClnTS1ztAu4fr2oO_E2lsAWmn-k3K5aCgyF5f3g2mCFmbY7mWNNMF2THx9mHLNGDvwW_R225DwOMjw3sB2yoO5s6SKYU=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 6" loading="lazy">
-      </div>
-      <div class="gallery-item">
-        <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZNipv0vXuRwbL8rSk0CDB7M3joxA4wzMDlQ-VPStODCNZffmw9SL996w4OyISzp5QTEIpvUH3TXUwksmXMiNxng4cgvsSCsPiaCp3UArjwDMhT4sm7hV_3yveYt0JsMSgsdSM1TpI4Bs2aXc_I=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 7" loading="lazy">
-      </div>
-      <div class="gallery-item">
-        <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZN5t3rOkpvOxxxPG_kJzGXtaKCbbvjLwgLcos-0RgTbvIbf04oK2MnA4o8xLuQU7vyWSENcjoco6y-6webbdeFjbqLTqwXd95VRPlEJdPurZoUOrZ7zzVpuItvGLMW7SUZks9DA00pCEWLC5w=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 8" loading="lazy">
-      </div>
+    <div class="gallery-item">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZPU18BQ9xEuZsfrneDbI3MaMmay2Qt5eDsIDSGCuX6PQGaYO9ptF648q7Qz3DKGBc2Y4aVCkdJSlmcmHdJ8Fh4E-Wh02CjdgwV_X2ZnK4Tx6XFFOgoCFrRZeoyu3vLnZRp-WTq5jvFABkZ--N8=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 2">
+    </div>
+    <div class="gallery-item">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZMk4aU0Xx1Mvoe1EVPRy85ZMpDXUo3LWSmLn-Di0QVYbFQZYbE4FLOKoXQaA5VHJuFEujJoeq4WUTmJKoy7eMGHyvabY_8YoLiMjjSacm5B1bwpisPuFz0KnBKmWKCUPb9FiJPfwXYxuV1ABuY=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 3">
+    </div>
+    <div class="gallery-item">
+      <img src="https://lh3.googleusercontent.com/places/ANXAkqGr00qVltKEPZHJueFOHwlymzx86ccSSMGus8qKnUTJ1c7IYHZZJ2PwN8HQe-x06_l_YI--v3vLZ7DTnPBhY8ZIfF18wa7Z7hM=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 4">
+    </div>
+    <div class="gallery-item">
+      <img src="https://lh3.googleusercontent.com/places/ANXAkqGYKFRtt2bdoG5fdEmvWCh9dMvVN0LZJJz-SQVA_RkhYXYNafFSEQ88rhF-xC5zE8pkKNhxHMwwVajDin0WxOwrPYH8YnazI1U=s1600-w600" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 5">
+    </div>
+    <div class="gallery-item">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZPX_avKqecNkLo8RRcQWqhFgVCZM5RVftXVC372ehbF4xtg-HHtO2SClnTS1ztAu4fr2oO_E2lsAWmn-k3K5aCgyF5f3g2mCFmbY7mWNNMF2THx9mHLNGDvwW_R225DwOMjw3sB2yoO5s6SKYU=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 6">
+    </div>
+    <div class="gallery-item">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZNipv0vXuRwbL8rSk0CDB7M3joxA4wzMDlQ-VPStODCNZffmw9SL996w4OyISzp5QTEIpvUH3TXUwksmXMiNxng4cgvsSCsPiaCp3UArjwDMhT4sm7hV_3yveYt0JsMSgsdSM1TpI4Bs2aXc_I=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 7">
+    </div>
+    <div class="gallery-item">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZN5t3rOkpvOxxxPG_kJzGXtaKCbbvjLwgLcos-0RgTbvIbf04oK2MnA4o8xLuQU7vyWSENcjoco6y-6webbdeFjbqLTqwXd95VRPlEJdPurZoUOrZ7zzVpuItvGLMW7SUZks9DA00pCEWLC5w=s1600-w800" alt="Odessa Kuaför Sarıyer çalışma fotoğrafı 8">
     </div>
   </div>
 </section>
 
 <!-- YORUMLAR -->
 <section id="yorumlar">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-label">Müşteri Yorumları</span>
-      <h2 class="section-title">Müşterilerimiz Ne Diyor?</h2>
-      <p class="section-sub">Google'da 63 yorum ve 4.5/5 puan ile Sarıyer'in en güvenilen kuaförlerinden biriyiz.</p>
+  <div style="text-align:center;margin-bottom:16px;">
+    <p class="section-label">MÜŞTERİ DENEYİMLERİ</p>
+    <h2 class="section-heading">Müşterilerimizin Sözleri</h2>
+  </div>
+  <div class="rating-display">
+    <div class="rating-score">4.5 / 5</div>
+    <div class="rating-label">Google Puan</div>
+    <div class="rating-label">63 Değerlendirme</div>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-quote">"Yıllardır geldiğim bir yer, her zaman çok hürmetkar ve güler yüzlüler. Tavsiye ederim. Neşe Hanım manikür ve kaş almada son derece başarılı. Her zaman çok zarifler. Hakan Bey ne istediğinizi anlıyor."</p>
+      <div class="review-author">— Google Yorumu</div>
+      <div class="review-name">Burcu Akmaner</div>
     </div>
-    <div class="testimonials-grid">
-      <div class="testimonial-card">
-        <span class="stars" style="color:#C9A87C;">★★★★★</span>
-        <p class="testimonial-quote">"Yıllardır geldiğim bir yer her zaman çok hürmetkar ve güler yüzlüler. Tavsiye ederim. Neşe Hanım manikür ve kaş almada son derece başarılı. Her zaman çok zarifler. Hakan Bey ne istediğinizi anlıyor."</p>
-        <p class="testimonial-author">— Burcu Akmaner · Google Yorumu</p>
-      </div>
-      <div class="testimonial-card">
-        <span class="stars" style="color:#C9A87C;">★★★★★</span>
-        <p class="testimonial-quote">"Hüseyin Bey her zaman hayal ettiğim doğal balyajı yaptı, çok emek verdi. İlk defa saçımı yaptırdıktan sonra gerçekten tam istediğimi gördüm, bütün ekip çok iyi çalışıyor."</p>
-        <p class="testimonial-author">— İrem Turkan · Google Yorumu</p>
-      </div>
-      <div class="testimonial-card">
-        <span class="stars" style="color:#C9A87C;">★★★★★</span>
-        <p class="testimonial-quote">"Senelerdir gittiğim ve hep memnun kaldığım yer. Temiz mekan, itinalı iş, güler yüzlü çalışanlar. İyiki varlar 💖"</p>
-        <p class="testimonial-author">— Fatma Uluevi · Google Yorumu</p>
-      </div>
-      <div class="testimonial-card">
-        <span class="stars" style="color:#C9A87C;">★★★★☆</span>
-        <p class="testimonial-quote">"Hijyenik çalışmaları ile profesyonel ekip mükemmel işler çıkartıyorlar ve çok pratikler. 5 yıldızı hak ediyor ancak fiyatlar biraz yüksek."</p>
-        <p class="testimonial-author">— Berrin Cinel · Google Yorumu</p>
-      </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-quote">"Hüseyin Bey her zaman hayal ettiğim doğal balyajı yaptı, çok emek verdi. İlk defa saçımı yaptırdıktan sonra gerçekten tam istediğimi gördüm. Bütün ekip çok iyi çalışıyor. Gönül rahatlığıyla saçınızı emanet edebilirsiniz."</p>
+      <div class="review-author">— Google Yorumu</div>
+      <div class="review-name">İrem Turkan</div>
     </div>
-    <div class="rating-badge-wrap">
-      <a href="https://search.google.com/local/reviews?placeid=ChIJD_9i33nKyhQRCTdX-4wZB2Q" target="_blank" rel="noopener" class="rating-badge">
-        <span class="google-g">G</span>
-        <span>Google'da 4.5/5 ⭐ — 63 Değerlendirme</span>
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-      </a>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-quote">"Senelerdir gittiğim ve hep memnun kaldığım yer. Temiz mekan, itinalı iş, güler yüzlü çalışanlar. İyiki varlar 💖"</p>
+      <div class="review-author">— Google Yorumu</div>
+      <div class="review-name">Fatma Uluevi</div>
     </div>
+    <div class="review-card" style="grid-column: 1 / -1; max-width: 420px; margin: 0 auto;">
+      <div class="review-stars">★★★★<span style="color:#8A8A8A;">★</span></div>
+      <p class="review-quote">"Hijyenik çalışmaları ile profesyonel ekip mükemmel işler çıkartıyorlar ve çok pratikler. 5 yıldızı hak ediyorlar, ancak fiyatlar biraz yüksek. 🤔"</p>
+      <div class="review-author">— Google Yorumu</div>
+      <div class="review-name">Berrin Cinel</div>
+    </div>
+  </div>
+  <div class="google-badge-wrap" style="margin-top:40px;">
+    <a href="https://search.google.com/local/reviews?placeid=ChIJD_9i33nKyhQRCTdX-4wZB2Q" target="_blank" rel="noopener" class="google-badge">GOOGLE'DA BİZİ DEĞERLENDİRİN →</a>
   </div>
 </section>
 
 <!-- İLETİŞİM -->
 <section id="iletisim">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-label">İletişim</span>
-      <h2 class="section-title">Bize Ulaşın</h2>
-      <p class="section-sub">Randevu almak veya bilgi almak için bizi arayabilir ya da WhatsApp'tan yazabilirsiniz.</p>
+  <div style="text-align:center;margin-bottom:56px;">
+    <p class="section-label">İLETİŞİM</p>
+    <h2 class="section-heading">Ziyaret Edin</h2>
+  </div>
+  <div class="contact-container">
+    <div class="contact-card">
+      <div class="contact-card-title">İletişim Bilgileri</div>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div class="contact-text">Maden, Kilyos Cd. No:145/2, 34450 Sarıyer/İstanbul, Türkiye</div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon" style="color:#D4A853;">📞</div>
+        <div class="contact-text">
+          <a href="tel:02123423585" class="contact-tel-link">(0212) 342 35 85</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">💬</div>
+        <div class="contact-text">
+          <a href="https://wa.me/902123423585?text=Merhaba%2C%20Odessa%20Kuaf%C3%B6r%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp: (0212) 342 35 85</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📷</div>
+        <div class="contact-text">
+          <a href="https://www.instagram.com/odessa_kuafor_sariyer/" target="_blank" rel="noopener">@odessa_kuafor_sariyer</a>
+        </div>
+      </div>
+      <div class="contact-hours" style="margin-top:8px;">
+        <div class="contact-hours-title">Çalışma Saatleri</div>
+        <div class="contact-hours-text">Pazartesi – Cumartesi &nbsp;|&nbsp; 09:00 – 19:00</div>
+        <div class="contact-hours-text" style="color:#8A8A8A;font-size:13px;margin-top:4px;">Pazar: Kapalı</div>
+      </div>
+      <div class="contact-btns">
+        <a href="tel:02123423585" class="btn-full btn-gold-full">HEMEN ARAYIN</a>
+        <a href="https://wa.me/902123423585?text=Merhaba%2C%20Odessa%20Kuaf%C3%B6r%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" class="btn-full btn-wa-full">WHATSAPP İLE RANDEVU</a>
+      </div>
     </div>
-    <div class="contact-grid">
-      <div class="contact-info">
-        <div class="contact-info-item">
-          <span class="contact-icon">📍</span>
-          <div>
-            <p class="contact-info-label">Adres</p>
-            <p class="contact-info-value">Maden, Kilyos Cd. No:145/2,<br>34450 Sarıyer/İstanbul, Türkiye</p>
-          </div>
-        </div>
-        <div class="contact-info-item">
-          <span class="contact-icon">📞</span>
-          <div>
-            <p class="contact-info-label">Telefon</p>
-            <p class="contact-info-value"><a href="tel:02123423585">(0212) 342 35 85</a></p>
-          </div>
-        </div>
-        <div class="contact-info-item">
-          <span class="contact-icon">💬</span>
-          <div>
-            <p class="contact-info-label">WhatsApp</p>
-            <p class="contact-info-value"><a href="https://wa.me/902123423585" target="_blank" rel="noopener">(0212) 342 35 85</a></p>
-          </div>
-        </div>
-        <div class="contact-info-item">
-          <span class="contact-icon">🕐</span>
-          <div>
-            <p class="contact-info-label">Çalışma Saatleri</p>
-            <div class="contact-hours-grid">
-              <span class="contact-hours-day">Pazartesi – Cumartesi</span>
-              <span class="contact-hours-time">09:00 – 19:00</span>
-              <span class="contact-hours-day">Pazar</span>
-              <span class="contact-hours-time">Kapalı</span>
-            </div>
-          </div>
-        </div>
-        <div class="contact-cta-btns">
-          <a href="https://wa.me/902123423585?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" class="btn-whatsapp">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            WhatsApp ile Randevu Al
-          </a>
-          <a href="tel:02123423585" class="btn-primary">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11 19.79 19.79 0 01.07 2.24 2 2 0 012 .07h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
-            Hemen Arayın
-          </a>
-        </div>
-      </div>
-      <div class="map-wrapper">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3000!2d29.0545!3d41.1942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14caca79df62fd0f%3A0x6407198cbbf83709!2sOdessa%20Kua%C3%B6r%20Sar%C4%B1yer!5e0!3m2!1str!2str!4v1700000000000!5m2!1str!2str" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Odessa Kuaför Sarıyer Harita"></iframe>
-      </div>
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3000!2d29.0511!3d41.1891!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14caca79df62ff0f%3A0x6407198bfb573709!2sOdessa%20Kuaf%C3%B6r%20Sar%C4%B1yer!5e0!3m2!1str!2str!4v1700000000000!5m2!1str!2str"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Odessa Kuaför Sarıyer Harita">
+      </iframe>
     </div>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
-  <div class="container">
-    <div class="footer-inner">
-      <div>
-        <p class="footer-brand-name">Odessa Kuaför Sarıyer</p>
-        <p class="footer-info">
-          Maden, Kilyos Cd. No:145/2, 34450 Sarıyer/İstanbul<br>
-          <a href="tel:02123423585">(0212) 342 35 85</a><br>
-          Pazartesi – Cumartesi: 09:00 – 19:00
-        </p>
-      </div>
-      <div>
-        <p class="footer-social-title">Bizi Takip Edin</p>
-        <div class="social-icons">
-          <a href="https://www.instagram.com/odessa_kuafor_sariyer/" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          </a>
-          <a href="#" class="social-icon" aria-label="Facebook">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-          </a>
-        </div>
+  <div class="footer-top-line"></div>
+  <div class="footer-main">
+    <div>
+      <div class="footer-brand-name">ODESSA KUAFÖR SARIYER</div>
+      <p class="footer-address">Maden, Kilyos Cd. No:145/2<br>34450 Sarıyer/İstanbul, Türkiye</p>
+      <p class="footer-hours-info">Pzt–Cmt: 09:00 – 19:00 &nbsp;|&nbsp; Pazar Kapalı</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Hızlı Bağlantılar</div>
+      <div class="footer-links">
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#yorumlar">Yorumlar</a>
+        <a href="#iletisim">İletişim</a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>© 2026 Odessa Kuaför Sarıyer. Tüm hakları saklıdır. | Developed by <a href="https://erbeon.com/" target="_blank" rel="noopener">ERBEON</a></p>
+    <div>
+      <div class="footer-col-title">İletişim</div>
+      <a href="tel:02123423585" class="footer-tel-display">(0212) 342 35 85</a>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/odessa_kuafor_sariyer/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/902123423585" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <div style="margin-top:16px;">
+        <a href="https://search.google.com/local/reviews?placeid=ChIJD_9i33nKyhQRCTdX-4wZB2Q" target="_blank" rel="noopener" style="font-size:12px;color:#8A8A8A;text-decoration:none;letter-spacing:1px;transition:color 0.3s;" onmouseover="this.style.color='#D4A853'" onmouseout="this.style.color='#8A8A8A'">★★★★½ &nbsp;4.5 / 5 · 63 Yorum</a>
+      </div>
     </div>
+  </div>
+  <div style="margin:0 32px;height:1px;background:rgba(255,255,255,0.05);"></div>
+  <div class="footer-bottom">
+    © 2026 Odessa Kuaför Sarıyer — Tüm hakları saklıdır &nbsp;|&nbsp; Developed by <a href="https://erbeon.com/" target="_blank" rel="noopener">ERBEON</a>
   </div>
 </footer>
 
-<!-- FLOATING WA -->
-<a href="https://wa.me/902123423585?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp ile yazın">
-  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-  <span class="wa-tooltip">WhatsApp ile yazın</span>
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/902123423585?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp ile yazın">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
 </a>
 
-<!-- MOBILE CTA BAR -->
-<div class="mobile-cta-bar">
-  <a href="tel:02123423585" class="mobile-cta-call">📞 Hemen Ara</a>
-  <a href="https://wa.me/902123423585?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" class="mobile-cta-wa">💬 WhatsApp</a>
+<!-- MOBİL STICKY BAR -->
+<div class="mobile-sticky-bar">
+  <a href="tel:02123423585">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="#111111"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    HEMEN ARA — (0212) 342 35 85
+  </a>
 </div>
 
-<!-- KVKK -->
-<div id="kvkk-banner">
-  <p>Bu web sitesi, daha iyi bir deneyim sunmak amacıyla çerezler kullanmaktadır. Sitemizi kullanarak <a href="#" onclick="return false;">Çerez Politikamızı</a> ve <a href="#" onclick="return false;">KVKK Aydınlatma Metni'ni</a> kabul etmiş olursunuz.</p>
-  <button id="kvkk-accept" onclick="acceptKVKK()">Kabul Et</button>
+<!-- KVKK BANNER -->
+<div class="kvkk-banner" id="kvkkBanner">
+  <p class="kvkk-text">
+    Bu web sitesi, kullanıcı deneyimini iyileştirmek amacıyla çerezler kullanmaktadır. Sitemizi kullanmaya devam ederek <a href="#iletisim">Gizlilik Politikamızı</a> kabul etmiş sayılırsınız. 6698 sayılı KVKK kapsamında kişisel verileriniz işlenmektedir.
+  </p>
+  <button class="kvkk-btn" onclick="acceptKvkk()">KABUL ET</button>
 </div>
 
 <script>
-  // NAV scroll
-  const navbar = document.getElementById('navbar');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 40) navbar.classList.add('scrolled');
-    else navbar.classList.remove('scrolled');
-  });
+// HAMBURGER MENU
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
 
-  // Hamburger
-  const hamburger = document.getElementById('hamburger');
-  const mobileMenu = document.getElementById('mobileMenu');
-  hamburger.addEventListener('click', () => {
+hamburger.addEventListener('click', function() {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('open');
+});
+
+hamburger.addEventListener('keydown', function(e) {
+  if (e.key === 'Enter' || e.key === ' ') {
     hamburger.classList.toggle('active');
     mobileMenu.classList.toggle('open');
-  });
-
-  function closeMobile() {
-    hamburger.classList.remove('active');
-    mobileMenu.classList.remove('open');
   }
+});
 
-  // Desktop nav show
-  function checkDesktop() {
-    const desktopNav = document.getElementById('desktopNav');
-    if (window.innerWidth >= 768) {
-      desktopNav.style.display = 'flex';
-      hamburger.style.display = 'none';
-    } else {
-      desktopNav.style.display = 'none';
-      hamburger.style.display = 'flex';
+function closeMobileMenu() {
+  hamburger.classList.remove('active');
+  mobileMenu.classList.remove('open');
+}
+
+// KVKK
+function acceptKvkk() {
+  document.getElementById('kvkkBanner').style.display = 'none';
+  try { localStorage.setItem('kvkk_accepted', '1'); } catch(e) {}
+}
+
+(function() {
+  try {
+    if (localStorage.getItem('kvkk_accepted') === '1') {
+      var b = document.getElementById('kvkkBanner');
+      if (b) b.style.display = 'none';
     }
-  }
-  checkDesktop();
-  window.addEventListener('resize', checkDesktop);
+  } catch(e) {}
+})();
 
-  // Smooth scroll for all anchor links
-  document.querySelectorAll('a[href^="#"]').forEach(a => {
-    a.addEventListener('click', e => {
-      const target = document.querySelector(a.getAttribute('href'));
-      if (target) {
-        e.preventDefault();
-        const offset = 70;
-        const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
-        window.scrollTo({ top, behavior: 'smooth' });
-        closeMobile();
-      }
-    });
+// NAV ACTIVE SCROLL
+window.addEventListener('scroll', function() {
+  var nav = document.getElementById('mainNav');
+  if (window.scrollY > 60) {
+    nav.style.background = 'rgba(13,13,13,0.99)';
+  } else {
+    nav.style.background = 'rgba(17,17,17,0.97)';
+  }
+});
+
+// SMOOTH SCROLL for footer links
+document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+  anchor.addEventListener('click', function(e) {
+    var target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      var offset = 64;
+      var top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    }
   });
-
-  // KVKK
-  function acceptKVKK() {
-    document.getElementById('kvkk-banner').style.display = 'none';
-    localStorage.setItem('kvkk_accepted', '1');
-  }
-  if (localStorage.getItem('kvkk_accepted') === '1') {
-    document.getElementById('kvkk-banner').style.display = 'none';
-  }
+});
 </script>
 </body>
 </html>
